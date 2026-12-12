@@ -1,40 +1,40 @@
 {
-  "as_of": "2026-12-10",
-  "generated": "2026-12-11T01:12Z",
+  "as_of": "2026-12-11",
+  "generated": "2026-12-12T01:14Z",
   "assets": {
     "gold": {
       "title": "Gold",
       "note": "",
       "conflict": {
         "state": "aligned",
-        "macro": "leans bearish",
+        "macro": "bearish",
         "trend": "bearish",
         "text": "Macro and price trend agree: both are bearish.",
-        "macro_net": -0.178,
-        "trend_score": -1.0
+        "macro_net": -0.393,
+        "trend_score": -0.987
       },
       "price": {
-        "value": "$3,665",
-        "note": "16.3% below the 90-day high"
+        "value": "$3,730",
+        "note": "14.8% below the 90-day high"
       },
       "bias": {
-        "score": 37,
-        "net": -0.261,
-        "label": "leans bearish",
+        "score": 27,
+        "net": -0.452,
+        "label": "bearish",
         "conviction": "moderate",
-        "bearish_pts": 36.6,
-        "bullish_pts": 10.6
+        "bearish_pts": 54.1,
+        "bullish_pts": 9.0
       },
-      "headline": "Gold reads leans bearish: real yields and price action outweigh war and fiscal risk.",
+      "headline": "Gold reads bearish: real yields and the Fed path outweigh war and fiscal risk.",
       "drivers": [
         {
           "key": "real_yield",
           "name": "Real yields",
           "short": "real yields",
           "weight": 27,
-          "score": -0.493,
-          "points": -13.3,
-          "reading": "10-year TIPS yield 2.81%, +2bp in two weeks.",
+          "score": -0.59,
+          "points": -15.9,
+          "reading": "10-year TIPS yield 2.80%, +7bp in two weeks.",
           "why": "Gold pays no interest, so higher inflation-adjusted yields raise the cost of holding it.",
           "source": "FRED DFII10",
           "status": "auto"
@@ -44,9 +44,9 @@
           "name": "Fed path",
           "short": "the Fed path",
           "weight": 18,
-          "score": -0.438,
-          "points": -7.9,
-          "reading": "Fed funds 3.75–4.00%, last move unchanged. 2-year yield 4.78%, +15bp in two weeks.",
+          "score": -0.712,
+          "points": -12.8,
+          "reading": "Fed funds 4.00–4.25%, last move +25bp. 2-year yield 4.78%, +17bp in two weeks.",
           "why": "A tightening Fed and rising 2-year yields pull money toward cash and bonds.",
           "source": "FRED DFEDTARU, DGS2; guidance from manual.json",
           "status": "auto"
@@ -56,9 +56,9 @@
           "name": "US dollar",
           "short": "the dollar",
           "weight": 13,
-          "score": -0.416,
-          "points": -5.4,
-          "reading": "DXY (rebuilt) 104.60, +0.8% in two weeks.",
+          "score": -0.918,
+          "points": -11.9,
+          "reading": "DXY (rebuilt) 105.69, +1.8% in two weeks.",
           "why": "Gold is priced in dollars. A stronger dollar makes it dearer for buyers in other currencies.",
           "source": "Alpha Vantage FX_DAILY, index rebuilt from six pairs",
           "status": "auto"
@@ -68,9 +68,9 @@
           "name": "Inflation expectations",
           "short": "inflation expectations",
           "weight": 9,
-          "score": 0.067,
-          "points": 0.6,
-          "reading": "10-year breakeven 2.13%, +1bp in two weeks.",
+          "score": -0.4,
+          "points": -3.6,
+          "reading": "10-year breakeven 2.09%, −6bp in two weeks.",
           "why": "Rising breakevens support gold as an inflation hedge. Steady ones mean yields are rising in real terms, not on inflation fears.",
           "source": "FRED T10YIE",
           "status": "auto"
@@ -92,9 +92,9 @@
           "name": "Price vs recent high",
           "short": "price action",
           "weight": 10,
-          "score": -1.0,
-          "points": -10.0,
-          "reading": "Gold $3,665, 16.3% below its 90-day high.",
+          "score": -0.987,
+          "points": -9.9,
+          "reading": "Gold $3,730, 14.8% below its 90-day high.",
           "why": "Checks whether the market is agreeing with the fundamentals.",
           "source": "Alpha Vantage GOLD_SILVER_HISTORY",
           "status": "auto"
@@ -104,9 +104,9 @@
           "name": "Fund positioning",
           "short": "fund positioning",
           "weight": 10,
-          "score": 0.475,
-          "points": 4.8,
-          "reading": "Managed money net long 92,294 contracts, COT index 31 of 100 (positions as of 2026-12-01), −11,320 over four weeks.",
+          "score": 0.375,
+          "points": 3.8,
+          "reading": "Managed money net long 98,851 contracts, COT index 35 of 100 (positions as of 2026-12-08), −13,490 over four weeks.",
           "why": "Hedge funds already heavily long leave few buyers left, so crowded longs raise downside risk. Crowded shorts raise squeeze risk. Set to contrarian in manual.json.",
           "source": "CFTC Disaggregated Futures Only, gold 088691",
           "status": "auto"
@@ -116,59 +116,59 @@
       "cot": {
         "group": "Managed money",
         "market": "COMEX gold futures",
-        "as_of": "2026-12-01",
-        "net": 92294,
-        "index": 31,
+        "as_of": "2026-12-08",
+        "net": 98851,
+        "index": 35,
         "changes": [
           {
             "label": "four weeks",
-            "value": -11320
+            "value": -13490
           },
           {
             "label": "thirteen weeks",
-            "value": -44477
+            "value": -36121
           }
         ],
         "other_label": "Producers and merchants",
-        "other_net": -545,
+        "other_net": 521,
         "mode": "contrarian"
       },
       "earnings": null,
-      "drawdown_pct": -16.3
+      "drawdown_pct": -14.8
     },
     "nasdaq": {
       "title": "Nasdaq-100",
       "note": "",
       "conflict": {
         "state": "aligned",
-        "macro": "leans bearish",
+        "macro": "bearish",
         "trend": "bearish",
         "text": "Macro and price trend agree: both are bearish.",
-        "macro_net": -0.182,
+        "macro_net": -0.333,
         "trend_score": -1.0
       },
       "price": {
-        "value": "26,852",
-        "note": "14.0% below the recent high"
+        "value": "25,980",
+        "note": "16.8% below the recent high"
       },
       "bias": {
-        "score": 38,
-        "net": -0.231,
-        "label": "leans bearish",
-        "conviction": "weak",
-        "bearish_pts": 30.6,
-        "bullish_pts": 7.5
+        "score": 31,
+        "net": -0.373,
+        "label": "bearish",
+        "conviction": "moderate",
+        "bearish_pts": 41.0,
+        "bullish_pts": 3.6
       },
-      "headline": "Nasdaq-100 reads leans bearish: real yields and the Fed path outweigh risk appetite.",
+      "headline": "Nasdaq-100 reads bearish: real yields and the Fed path outweigh AI earnings momentum.",
       "drivers": [
         {
           "key": "real_yield",
           "name": "Real yields",
           "short": "real yields",
           "weight": 22,
-          "score": -0.493,
-          "points": -10.8,
-          "reading": "10-year TIPS yield 2.81%, +2bp in two weeks.",
+          "score": -0.59,
+          "points": -13.0,
+          "reading": "10-year TIPS yield 2.80%, +7bp in two weeks.",
           "why": "Growth stocks are valued on distant earnings. Higher real yields discount those earnings harder.",
           "source": "FRED DFII10",
           "status": "auto"
@@ -178,9 +178,9 @@
           "name": "Fed path",
           "short": "the Fed path",
           "weight": 14,
-          "score": -0.438,
-          "points": -6.1,
-          "reading": "Fed funds 3.75–4.00%, last move unchanged. 2-year yield 4.78%, +15bp in two weeks.",
+          "score": -0.712,
+          "points": -10.0,
+          "reading": "Fed funds 4.00–4.25%, last move +25bp. 2-year yield 4.78%, +17bp in two weeks.",
           "why": "Tighter policy raises borrowing costs and competes with stocks for money.",
           "source": "FRED DFEDTARU, DGS2; guidance from manual.json",
           "status": "auto"
@@ -190,9 +190,9 @@
           "name": "Risk appetite",
           "short": "risk appetite",
           "weight": 14,
-          "score": 0.282,
-          "points": 3.9,
-          "reading": "VIX 20.7 (−7.6), high-yield spread 3.65% (−12bp).",
+          "score": -0.164,
+          "points": -2.3,
+          "reading": "VIX 26.2 (−0.6), high-yield spread 3.76% (−1bp).",
           "why": "Low volatility and tight credit spreads mean investors are comfortable owning risk.",
           "source": "FRED VIXCLS, BAMLH0A0HYM2",
           "status": "auto"
@@ -252,7 +252,7 @@
           "weight": 6,
           "score": -1.0,
           "points": -6.0,
-          "reading": "Nasdaq-100 26,852, 14.0% below its recent high.",
+          "reading": "Nasdaq-100 25,980, 16.8% below its recent high.",
           "why": "Trend confirmation. Trading within a few percent of the recent high counts as bullish.",
           "source": "FRED NASDAQ100",
           "status": "auto"
@@ -262,71 +262,73 @@
           "name": "Fund positioning",
           "short": "fund positioning",
           "weight": 5,
-          "score": -0.425,
-          "points": -2.1,
-          "reading": "Leveraged funds net short 18,061 contracts, COT index 67 of 100 (positions as of 2026-12-01), −28,134 over four weeks.",
+          "score": -0.825,
+          "points": -4.1,
+          "reading": "Leveraged funds net short 830 contracts, COT index 83 of 100 (positions as of 2026-12-08), −14,797 over four weeks.",
           "why": "Leveraged funds are often hedging, so this is a noisy signal. Contrarian mode treats a crowded long as a risk and a crowded short as squeeze fuel. Set in manual.json.",
           "source": "CFTC Traders in Financial Futures, Nasdaq mini 209742",
           "status": "auto"
         }
       ],
-      "flags": [],
+      "flags": [
+        "Fund positioning is stretched (COT index 83 of 100). Crowded positioning makes sharp reversals more likely."
+      ],
       "cot": {
         "group": "Leveraged funds",
         "market": "E-mini Nasdaq-100 futures",
-        "as_of": "2026-12-01",
-        "net": -18061,
-        "index": 67,
+        "as_of": "2026-12-08",
+        "net": -830,
+        "index": 83,
         "changes": [
           {
             "label": "four weeks",
-            "value": -28134
+            "value": -14797
           },
           {
             "label": "thirteen weeks",
-            "value": -3969
+            "value": 31042
           }
         ],
         "other_label": "Asset managers",
-        "other_net": 82414,
+        "other_net": 81644,
         "mode": "contrarian"
       },
       "earnings": null,
-      "drawdown_pct": -14.0
+      "drawdown_pct": -16.8
     },
     "dxy": {
       "title": "Dollar (DXY)",
       "note": "",
       "conflict": {
-        "state": "unclear",
-        "macro": "leans bullish",
+        "state": "aligned",
+        "macro": "bullish",
         "trend": "bullish",
-        "text": "Price trend is flat or the macro reading is weak, so the two neither confirm nor contradict each other.",
-        "macro_net": 0.126,
-        "trend_score": 0.37
+        "text": "Macro and price trend agree: both are bullish.",
+        "macro_net": 0.291,
+        "trend_score": 0.654
       },
       "price": {
-        "value": "104.60",
-        "note": "0.4% below the seven-week high"
+        "value": "105.69",
+        "note": "0.0% below the seven-week high"
       },
       "bias": {
-        "score": 57,
-        "net": 0.141,
-        "label": "leans bullish",
-        "conviction": "weak",
-        "bearish_pts": 8.5,
-        "bullish_pts": 22.6
+        "score": 66,
+        "net": 0.313,
+        "label": "bullish",
+        "conviction": "moderate",
+        "bearish_pts": 3.0,
+        "bullish_pts": 34.3
       },
-      "headline": "Dollar (DXY) reads leans bullish: the policy path and US real yields outweigh the rate gap.",
+      "headline": "Dollar (DXY) reads bullish: the policy path and the rate gap outweigh fiscal worries.",
       "drivers": [
         {
           "key": "rate_gap",
           "name": "Rate gap vs Europe and Japan",
           "short": "the rate gap",
           "weight": 20,
-          "score": -0.203,
-          "points": -4.1,
-          "reading": "Fed funds mid 3.88% vs ECB 2.50%, BoJ 1.25%, BoE 3.75%. Weighted by index share, the US rate gap is 1.40 points, −0.21 points over four weeks.",
+          "score": 0.359,
+          "points": 7.2,
+          "reading": "Fed funds mid 4.12% vs ECB 2.50%, BoJ 1.25%, BoE 3.75%. Weighted by index share, the US rate gap is 1.65 points, +0.04 points over four weeks.",
           "why": "The index is 57.6% euro and 13.6% yen. A wider gap between US rates and theirs pulls money into dollars.",
           "source": "FRED DFEDTARU; ECB, BoJ and BoE rates from manual.json",
           "status": "manual"
@@ -336,9 +338,9 @@
           "name": "Expected policy path",
           "short": "the policy path",
           "weight": 20,
-          "score": 0.438,
-          "points": 8.8,
-          "reading": "US 2-year yield +15bp in two weeks. Futures give the Fed better than even odds of another hike on 28 October. The ECB is not expected to move before December, and the BoJ's split vote points to gradual tightening.",
+          "score": 0.462,
+          "points": 9.2,
+          "reading": "US 2-year yield +17bp in two weeks. Futures give the Fed better than even odds of another hike on 28 October. The ECB is not expected to move before December, and the BoJ's split vote points to gradual tightening.",
           "why": "Markets trade where central banks are heading, not just where rates are. A Fed priced for more hikes than the ECB and BoJ supports the dollar. The edge is entered by hand.",
           "source": "FRED DGS2; edge from manual.json",
           "status": "manual"
@@ -348,9 +350,9 @@
           "name": "US real yields",
           "short": "US real yields",
           "weight": 10,
-          "score": 0.493,
-          "points": 4.9,
-          "reading": "10-year TIPS yield 2.81%, +2bp in two weeks. Higher US real yields draw in foreign money.",
+          "score": 0.59,
+          "points": 5.9,
+          "reading": "10-year TIPS yield 2.80%, +7bp in two weeks. Higher US real yields draw in foreign money.",
           "why": "Higher inflation-adjusted returns on Treasuries draw in foreign money.",
           "source": "FRED DFII10",
           "status": "auto"
@@ -360,9 +362,9 @@
           "name": "Safe-haven demand",
           "short": "safe-haven demand",
           "weight": 10,
-          "score": -0.141,
-          "points": -1.4,
-          "reading": "VIX 20.7 (−7.6), high-yield spread 3.65% (−12bp). Calm markets mean less safe-haven demand for the dollar.",
+          "score": 0.082,
+          "points": 0.8,
+          "reading": "VIX 26.2 (−0.6), high-yield spread 3.76% (−1bp). Calm markets mean less safe-haven demand for the dollar.",
           "why": "The dollar tends to catch a bid when volatility and credit spreads jump. Calm markets take that support away.",
           "source": "FRED VIXCLS, BAMLH0A0HYM2",
           "status": "auto"
@@ -408,9 +410,9 @@
           "name": "Price trend",
           "short": "price trend",
           "weight": 6,
-          "score": 0.37,
-          "points": 2.2,
-          "reading": "DXY 104.60, 0.4% below its seven-week high, −0.2% over the week.",
+          "score": 0.654,
+          "points": 3.9,
+          "reading": "DXY 105.69, 0.0% below its seven-week high, +0.6% over the week.",
           "why": "Trend confirmation. A rising index close to its recent high counts as bullish.",
           "source": "Alpha Vantage FX_DAILY, index rebuilt from six pairs",
           "status": "auto"
@@ -420,9 +422,9 @@
           "name": "Fund positioning",
           "short": "fund positioning",
           "weight": 6,
-          "score": 0.125,
-          "points": 0.8,
-          "reading": "Leveraged funds net short 1,546 contracts, COT index 45 of 100 (positions as of 2026-12-01), −4,857 over four weeks.",
+          "score": 0.225,
+          "points": 1.4,
+          "reading": "Leveraged funds net short 3,780 contracts, COT index 41 of 100 (positions as of 2026-12-08), −6,630 over four weeks.",
           "why": "Dollar index futures are a thin market, so this is a noisy signal. Contrarian mode treats a crowded long as a risk. Set in manual.json.",
           "source": "CFTC Traders in Financial Futures, ICE dollar index 098662",
           "status": "auto"
@@ -434,35 +436,35 @@
       "cot": {
         "group": "Leveraged funds",
         "market": "ICE US Dollar Index futures",
-        "as_of": "2026-12-01",
-        "net": -1546,
-        "index": 45,
+        "as_of": "2026-12-08",
+        "net": -3780,
+        "index": 41,
         "changes": [
           {
             "label": "four weeks",
-            "value": -4857
+            "value": -6630
           },
           {
             "label": "thirteen weeks",
-            "value": -8679
+            "value": -9966
           }
         ],
         "other_label": "Asset managers",
-        "other_net": 19554,
+        "other_net": 21735,
         "mode": "contrarian"
       },
       "earnings": null,
-      "drawdown_pct": -0.4
+      "drawdown_pct": 0.0
     },
     "eurusd": {
       "title": "EURUSD",
       "note": "Bullish means the euro rising against the dollar.",
       "conflict": {
-        "state": "unclear",
-        "macro": "neutral",
+        "state": "aligned",
+        "macro": "leans bearish",
         "trend": "bearish",
-        "text": "Price trend is flat or the macro reading is weak, so the two neither confirm nor contradict each other.",
-        "macro_net": -0.023,
+        "text": "Macro and price trend agree: both are bearish.",
+        "macro_net": -0.229,
         "trend_score": -0.613
       },
       "price": {
@@ -470,23 +472,23 @@
         "note": "−0.5% over the week, −2.6% over four weeks"
       },
       "bias": {
-        "score": 45,
-        "net": -0.094,
+        "score": 36,
+        "net": -0.275,
         "label": "leans bearish",
-        "conviction": "weak",
-        "bearish_pts": 22.5,
-        "bullish_pts": 13.1
+        "conviction": "moderate",
+        "bearish_pts": 35.7,
+        "bullish_pts": 8.0
       },
-      "headline": "EURUSD reads leans bearish: the policy path and price trend outweigh fund positioning.",
+      "headline": "EURUSD reads leans bearish: the rate gap and the policy path outweigh fund positioning.",
       "drivers": [
         {
           "key": "rate_gap",
           "name": "Rate gap",
           "short": "the rate gap",
           "weight": 26,
-          "score": 0.156,
-          "points": 4.1,
-          "reading": "ECB 2.50% vs Fed 3.88%: the gap is −1.38 points, +0.25 over four weeks.",
+          "score": -0.406,
+          "points": -10.6,
+          "reading": "ECB 2.50% vs Fed 4.12%: the gap is −1.62 points, +0.00 over four weeks.",
           "why": "A higher US policy rate than the ECB's pulls money into dollars. A narrowing gap helps the euro.",
           "source": "FRED DFEDTARU; ECB, BoJ and BoE rates from manual.json",
           "status": "manual"
@@ -496,9 +498,9 @@
           "name": "Expected policy path",
           "short": "the policy path",
           "weight": 22,
-          "score": -0.338,
-          "points": -7.4,
-          "reading": "US 2-year yield +15bp in two weeks. The ECB hiked on 10 September, but markets price at most one more hike this year while the Fed is signalling another.",
+          "score": -0.362,
+          "points": -8.0,
+          "reading": "US 2-year yield +17bp in two weeks. The ECB hiked on 10 September, but markets price at most one more hike this year while the Fed is signalling another.",
           "why": "Markets trade where central banks are heading. The regional edge is entered by hand and blended with the move in US 2-year yields.",
           "source": "FRED DGS2; regional edge from manual.json",
           "status": "manual"
@@ -508,9 +510,9 @@
           "name": "US real yields",
           "short": "US real yields",
           "weight": 12,
-          "score": -0.493,
-          "points": -5.9,
-          "reading": "10-year TIPS yield 2.81%, +2bp in two weeks. Higher US real yields pull money out of the euro.",
+          "score": -0.59,
+          "points": -7.1,
+          "reading": "10-year TIPS yield 2.80%, +7bp in two weeks. Higher US real yields pull money out of the euro.",
           "why": "Higher inflation-adjusted returns on Treasuries draw in foreign money and lift the dollar.",
           "source": "FRED DFII10",
           "status": "auto"
@@ -520,9 +522,9 @@
           "name": "Risk mood",
           "short": "the risk mood",
           "weight": 10,
-          "score": 0.141,
-          "points": 1.4,
-          "reading": "VIX 20.7 (−7.6), high-yield spread 3.65% (−12bp). Calm markets ease demand for the dollar as a safe haven.",
+          "score": -0.082,
+          "points": -0.8,
+          "reading": "VIX 26.2 (−0.6), high-yield spread 3.76% (−1bp). Calm markets ease demand for the dollar as a safe haven.",
           "why": "Calm markets ease demand for the dollar as a safe haven.",
           "source": "FRED VIXCLS, BAMLH0A0HYM2",
           "status": "auto"
@@ -556,35 +558,35 @@
           "name": "Fund positioning",
           "short": "fund positioning",
           "weight": 8,
-          "score": 0.95,
-          "points": 7.6,
-          "reading": "Leveraged funds net short 62,701 contracts, COT index 12 of 100 (positions as of 2026-12-01), +15,858 over four weeks.",
+          "score": 1.0,
+          "points": 8.0,
+          "reading": "Leveraged funds net short 81,580 contracts, COT index 0 of 100 (positions as of 2026-12-08), −9,904 over four weeks.",
           "why": "Currency futures are a specialised market, so this is a noisy signal. Contrarian mode treats a crowded long as a reversal risk. Set in manual.json.",
           "source": "CFTC Traders in Financial Futures, CME currency futures",
           "status": "auto"
         }
       ],
       "flags": [
-        "Fund positioning is stretched (COT index 12 of 100). Crowded positioning makes sharp reversals more likely."
+        "Fund positioning is stretched (COT index 0 of 100). Crowded positioning makes sharp reversals more likely."
       ],
       "cot": {
         "group": "Leveraged funds",
         "market": "CME euro futures",
-        "as_of": "2026-12-01",
-        "net": -62701,
-        "index": 12,
+        "as_of": "2026-12-08",
+        "net": -81580,
+        "index": 0,
         "changes": [
           {
             "label": "four weeks",
-            "value": 15858
+            "value": -9904
           },
           {
             "label": "thirteen weeks",
-            "value": -24528
+            "value": -48295
           }
         ],
         "other_label": "Asset managers",
-        "other_net": 188237,
+        "other_net": 241488,
         "mode": "contrarian"
       },
       "earnings": null,
@@ -595,10 +597,10 @@
       "note": "Bullish means the dollar rising against the yen.",
       "conflict": {
         "state": "aligned",
-        "macro": "leans bullish",
+        "macro": "bullish",
         "trend": "bullish",
         "text": "Macro and price trend agree: both are bullish.",
-        "macro_net": 0.2,
+        "macro_net": 0.37,
         "trend_score": 0.337
       },
       "price": {
@@ -606,23 +608,23 @@
         "note": "+0.5% over the week, +1.1% over four weeks"
       },
       "bias": {
-        "score": 61,
-        "net": 0.216,
-        "label": "leans bullish",
-        "conviction": "weak",
-        "bearish_pts": 0,
-        "bullish_pts": 21.6
+        "score": 68,
+        "net": 0.366,
+        "label": "bullish",
+        "conviction": "moderate",
+        "bearish_pts": 1.2,
+        "bullish_pts": 37.8
       },
-      "headline": "USDJPY reads leans bullish: the policy path and US real yields point the same way.",
+      "headline": "USDJPY reads bullish: the rate gap and US real yields outweigh the risk mood.",
       "drivers": [
         {
           "key": "rate_gap",
           "name": "Rate gap",
           "short": "the rate gap",
           "weight": 26,
-          "score": 0.0,
-          "points": 0.0,
-          "reading": "Fed 3.88% vs BoJ 1.25%: the gap is +2.62 points, −0.25 over four weeks.",
+          "score": 0.5,
+          "points": 13.0,
+          "reading": "Fed 4.12% vs BoJ 1.25%: the gap is +2.88 points, +0.00 over four weeks.",
           "why": "The US rate is far above Japan's, which rewards holding dollars over yen. A narrowing gap helps the yen.",
           "source": "FRED DFEDTARU; ECB, BoJ and BoE rates from manual.json",
           "status": "manual"
@@ -632,9 +634,9 @@
           "name": "Expected policy path",
           "short": "the policy path",
           "weight": 22,
-          "score": 0.288,
-          "points": 6.3,
-          "reading": "US 2-year yield +15bp in two weeks. The BoJ raised rates to 1.25% and signalled more, but the gap to US rates is still wide.",
+          "score": 0.312,
+          "points": 6.9,
+          "reading": "US 2-year yield +17bp in two weeks. The BoJ raised rates to 1.25% and signalled more, but the gap to US rates is still wide.",
           "why": "Markets trade where central banks are heading. The regional edge is entered by hand and blended with the move in US 2-year yields.",
           "source": "FRED DGS2; regional edge from manual.json",
           "status": "manual"
@@ -644,9 +646,9 @@
           "name": "US real yields",
           "short": "US real yields",
           "weight": 12,
-          "score": 0.493,
-          "points": 5.9,
-          "reading": "10-year TIPS yield 2.81%, +2bp in two weeks. Higher US real yields widen the return gap over the yen.",
+          "score": 0.59,
+          "points": 7.1,
+          "reading": "10-year TIPS yield 2.80%, +7bp in two weeks. Higher US real yields widen the return gap over the yen.",
           "why": "Higher inflation-adjusted returns on Treasuries draw in foreign money and lift the dollar.",
           "source": "FRED DFII10",
           "status": "auto"
@@ -656,9 +658,9 @@
           "name": "Risk mood",
           "short": "the risk mood",
           "weight": 10,
-          "score": 0.197,
-          "points": 2.0,
-          "reading": "VIX 20.7 (−7.6), high-yield spread 3.65% (−12bp). Calm markets weaken the yen as a safe haven.",
+          "score": -0.115,
+          "points": -1.2,
+          "reading": "VIX 26.2 (−0.6), high-yield spread 3.76% (−1bp). Calm markets weaken the yen as a safe haven.",
           "why": "Calm markets weaken the yen as a safe haven.",
           "source": "FRED VIXCLS, BAMLH0A0HYM2",
           "status": "auto"
@@ -692,9 +694,9 @@
           "name": "Fund positioning",
           "short": "fund positioning",
           "weight": 8,
-          "score": 0.2,
-          "points": 1.6,
-          "reading": "Leveraged funds net short 25,512 contracts, COT index 58 of 100 (positions as of 2026-12-01), −10,695 over four weeks.",
+          "score": 0.625,
+          "points": 5.0,
+          "reading": "Leveraged funds net short 644 contracts, COT index 75 of 100 (positions as of 2026-12-08), +16,211 over four weeks.",
           "why": "Positioning is in yen futures, so a crowded long yen counts as bullish for USDJPY, since crowded trades tend to reverse. Set in manual.json.",
           "source": "CFTC Traders in Financial Futures, CME currency futures",
           "status": "auto"
@@ -706,21 +708,21 @@
       "cot": {
         "group": "Leveraged funds",
         "market": "CME yen futures",
-        "as_of": "2026-12-01",
-        "net": -25512,
-        "index": 58,
+        "as_of": "2026-12-08",
+        "net": -644,
+        "index": 75,
         "changes": [
           {
             "label": "four weeks",
-            "value": -10695
+            "value": 16211
           },
           {
             "label": "thirteen weeks",
-            "value": 76676
+            "value": 48454
           }
         ],
         "other_label": "Asset managers",
-        "other_net": 53047,
+        "other_net": -28857,
         "mode": "contrarian"
       },
       "earnings": null,
@@ -730,35 +732,35 @@
       "title": "GBPUSD",
       "note": "Bullish means sterling rising against the dollar.",
       "conflict": {
-        "state": "unclear",
+        "state": "aligned",
         "macro": "leans bearish",
-        "trend": "flat",
-        "text": "Price trend is flat or the macro reading is weak, so the two neither confirm nor contradict each other.",
-        "macro_net": -0.09,
-        "trend_score": -0.185
+        "trend": "bearish",
+        "text": "Macro and price trend agree: both are bearish.",
+        "macro_net": -0.275,
+        "trend_score": -0.564
       },
       "price": {
-        "value": "1.3051",
-        "note": "+0.3% over the week, −1.7% over four weeks"
+        "value": "1.2906",
+        "note": "−0.5% over the week, −2.4% over four weeks"
       },
       "bias": {
-        "score": 45,
-        "net": -0.102,
-        "label": "leans bearish",
-        "conviction": "weak",
-        "bearish_pts": 15.0,
-        "bullish_pts": 4.9
+        "score": 35,
+        "net": -0.309,
+        "label": "bearish",
+        "conviction": "moderate",
+        "bearish_pts": 37.0,
+        "bullish_pts": 6.0
       },
-      "headline": "GBPUSD reads leans bearish: US real yields and the policy path outweigh fund positioning.",
+      "headline": "GBPUSD reads bearish: the rate gap and US real yields outweigh fund positioning.",
       "drivers": [
         {
           "key": "rate_gap",
           "name": "Rate gap",
           "short": "the rate gap",
           "weight": 26,
-          "score": -0.031,
-          "points": -0.8,
-          "reading": "BoE 3.75% vs Fed 3.88%: the gap is −0.12 points, +0.00 over four weeks.",
+          "score": -0.594,
+          "points": -15.4,
+          "reading": "BoE 3.75% vs Fed 4.12%: the gap is −0.38 points, −0.25 over four weeks.",
           "why": "A higher US policy rate than the BoE's pulls money into dollars. A narrowing gap helps sterling.",
           "source": "FRED DFEDTARU; ECB, BoJ and BoE rates from manual.json",
           "status": "manual"
@@ -768,9 +770,9 @@
           "name": "Expected policy path",
           "short": "the policy path",
           "weight": 22,
-          "score": -0.238,
-          "points": -5.2,
-          "reading": "US 2-year yield +15bp in two weeks. The BoE held at 3.75% and warned a long Middle East conflict could warrant tighter policy, but the Fed is further ahead.",
+          "score": -0.262,
+          "points": -5.8,
+          "reading": "US 2-year yield +17bp in two weeks. The BoE held at 3.75% and warned a long Middle East conflict could warrant tighter policy, but the Fed is further ahead.",
           "why": "Markets trade where central banks are heading. The regional edge is entered by hand and blended with the move in US 2-year yields.",
           "source": "FRED DGS2; regional edge from manual.json",
           "status": "manual"
@@ -780,9 +782,9 @@
           "name": "US real yields",
           "short": "US real yields",
           "weight": 12,
-          "score": -0.493,
-          "points": -5.9,
-          "reading": "10-year TIPS yield 2.81%, +2bp in two weeks. Higher US real yields pull money out of sterling.",
+          "score": -0.59,
+          "points": -7.1,
+          "reading": "10-year TIPS yield 2.80%, +7bp in two weeks. Higher US real yields pull money out of sterling.",
           "why": "Higher inflation-adjusted returns on Treasuries draw in foreign money and lift the dollar.",
           "source": "FRED DFII10",
           "status": "auto"
@@ -792,9 +794,9 @@
           "name": "Risk mood",
           "short": "the risk mood",
           "weight": 10,
-          "score": 0.169,
-          "points": 1.7,
-          "reading": "VIX 20.7 (−7.6), high-yield spread 3.65% (−12bp). Calm markets ease demand for the dollar as a safe haven.",
+          "score": -0.099,
+          "points": -1.0,
+          "reading": "VIX 26.2 (−0.6), high-yield spread 3.76% (−1bp). Calm markets ease demand for the dollar as a safe haven.",
           "why": "Calm markets ease demand for the dollar as a safe haven.",
           "source": "FRED VIXCLS, BAMLH0A0HYM2",
           "status": "auto"
@@ -816,9 +818,9 @@
           "name": "Price trend",
           "short": "price trend",
           "weight": 12,
-          "score": -0.185,
-          "points": -2.2,
-          "reading": "GBPUSD 1.3051, +0.3% over the week, −1.7% over four weeks.",
+          "score": -0.564,
+          "points": -6.8,
+          "reading": "GBPUSD 1.2906, −0.5% over the week, −2.4% over four weeks.",
           "why": "Trend confirmation. The score blends the last week and the last four weeks.",
           "source": "Alpha Vantage FX_DAILY",
           "status": "auto"
@@ -828,33 +830,35 @@
           "name": "Fund positioning",
           "short": "fund positioning",
           "weight": 8,
-          "score": 0.4,
-          "points": 3.2,
-          "reading": "Leveraged funds net long 20,693 contracts, COT index 34 of 100 (positions as of 2026-12-01), −5,970 over four weeks.",
+          "score": 0.75,
+          "points": 6.0,
+          "reading": "Leveraged funds net long 7,144 contracts, COT index 20 of 100 (positions as of 2026-12-08), −27,351 over four weeks.",
           "why": "Currency futures are a specialised market, so this is a noisy signal. Contrarian mode treats a crowded long as a reversal risk. Set in manual.json.",
           "source": "CFTC Traders in Financial Futures, CME currency futures",
           "status": "auto"
         }
       ],
-      "flags": [],
+      "flags": [
+        "Fund positioning is stretched (COT index 20 of 100). Crowded positioning makes sharp reversals more likely."
+      ],
       "cot": {
         "group": "Leveraged funds",
         "market": "CME pound futures",
-        "as_of": "2026-12-01",
-        "net": 20693,
-        "index": 34,
+        "as_of": "2026-12-08",
+        "net": 7144,
+        "index": 20,
         "changes": [
           {
             "label": "four weeks",
-            "value": -5970
+            "value": -27351
           },
           {
             "label": "thirteen weeks",
-            "value": -22474
+            "value": -27483
           }
         ],
         "other_label": "Asset managers",
-        "other_net": -94585,
+        "other_net": -57908,
         "mode": "contrarian"
       },
       "earnings": null,
@@ -868,7 +872,7 @@
         "macro": "leans bearish",
         "trend": "flat",
         "text": "Price trend is flat or the macro reading is weak, so the two neither confirm nor contradict each other.",
-        "macro_net": -0.114,
+        "macro_net": -0.199,
         "trend_score": -0.286
       },
       "price": {
@@ -876,14 +880,14 @@
         "note": "23.5% below its 90-day high"
       },
       "bias": {
-        "score": 43,
-        "net": -0.146,
+        "score": 39,
+        "net": -0.215,
         "label": "leans bearish",
         "conviction": "weak",
-        "bearish_pts": 12.7,
-        "bullish_pts": 0
+        "bearish_pts": 19.3,
+        "bullish_pts": 0.8
       },
-      "headline": "USOIL reads leans bearish: the dollar and price trend point the same way.",
+      "headline": "USOIL reads leans bearish: the dollar and price trend outweigh risk mood.",
       "drivers": [
         {
           "key": "supply",
@@ -902,9 +906,9 @@
           "name": "Dollar link",
           "short": "the dollar",
           "weight": 16,
-          "score": -0.416,
-          "points": -6.7,
-          "reading": "DXY (rebuilt) +0.8% in two weeks. Oil is priced in dollars, so a stronger dollar tends to weigh on it.",
+          "score": -0.918,
+          "points": -14.7,
+          "reading": "DXY (rebuilt) +1.8% in two weeks. Oil is priced in dollars, so a stronger dollar tends to weigh on it.",
           "why": "Oil is priced in dollars, so a stronger dollar makes it dearer for buyers using other currencies.",
           "source": "Alpha Vantage FX_DAILY (via the dollar index)",
           "status": "auto"
@@ -926,9 +930,9 @@
           "name": "Risk mood",
           "short": "risk mood",
           "weight": 12,
-          "score": -0.113,
-          "points": -1.4,
-          "reading": "VIX 20.7 (−7.6), high-yield spread 3.65% (−12bp). Calmer markets usually go with steadier growth expectations and firmer oil demand.",
+          "score": 0.066,
+          "points": 0.8,
+          "reading": "VIX 26.2 (−0.6), high-yield spread 3.76% (−1bp). Calmer markets usually go with steadier growth expectations and firmer oil demand.",
           "why": "Calmer markets usually go with steadier growth expectations and firmer oil demand.",
           "source": "FRED VIXCLS, BAMLH0A0HYM2",
           "status": "auto"
@@ -957,18 +961,18 @@
       "key": "real_yield",
       "name": "Real yields",
       "phrase": "real yields",
-      "gold": -0.493,
-      "nasdaq": -0.493,
-      "dxy": 0.493,
+      "gold": -0.59,
+      "nasdaq": -0.59,
+      "dxy": 0.59,
       "verdict": "agree"
     },
     {
       "key": "fed_path",
       "name": "Fed path",
       "phrase": "the Fed path",
-      "gold": -0.438,
-      "nasdaq": -0.438,
-      "dxy": 0.438,
+      "gold": -0.712,
+      "nasdaq": -0.712,
+      "dxy": 0.462,
       "verdict": "agree"
     },
     {
@@ -986,30 +990,30 @@
     {
       "key": "dxy",
       "name": "Dollar (DXY)",
-      "bias": 57,
-      "label": "leans bullish",
-      "conflict": "unclear"
+      "bias": 66,
+      "label": "bullish",
+      "conflict": "aligned"
     },
     {
       "key": "eurusd",
       "name": "EURUSD",
-      "bias": 45,
+      "bias": 36,
       "label": "leans bearish",
-      "conflict": "unclear"
+      "conflict": "aligned"
     },
     {
       "key": "usdjpy",
       "name": "USDJPY",
-      "bias": 61,
-      "label": "leans bullish",
+      "bias": 68,
+      "label": "bullish",
       "conflict": "aligned"
     },
     {
       "key": "gbpusd",
       "name": "GBPUSD",
-      "bias": 45,
-      "label": "leans bearish",
-      "conflict": "unclear"
+      "bias": 35,
+      "label": "bearish",
+      "conflict": "aligned"
     }
   ],
   "watch": [
