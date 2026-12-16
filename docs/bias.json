@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-15",
-  "generated": "2026-12-16T03:31Z",
+  "generated": "2026-12-16T18:42Z",
   "assets": {
     "gold": {
       "title": "Gold",
@@ -144,22 +144,22 @@
         "macro": "bearish",
         "trend": "bearish",
         "text": "Macro and price trend agree: both are bearish.",
-        "macro_net": -0.309,
+        "macro_net": -0.344,
         "trend_score": -1.0
       },
       "price": {
-        "value": "25,952",
-        "note": "16.9% below the recent high"
+        "value": "25,728",
+        "note": "17.6% below the recent high"
       },
       "bias": {
-        "score": 32,
-        "net": -0.35,
+        "score": 31,
+        "net": -0.383,
         "label": "bearish",
         "conviction": "moderate",
-        "bearish_pts": 38.6,
+        "bearish_pts": 41.9,
         "bullish_pts": 3.6
       },
-      "headline": "Nasdaq-100 reads bearish: real yields and the Fed path outweigh AI earnings momentum.",
+      "headline": "Nasdaq-100 reads bearish: real yields and risk appetite outweigh AI earnings momentum.",
       "drivers": [
         {
           "key": "real_yield",
@@ -190,9 +190,9 @@
           "name": "Risk appetite",
           "short": "risk appetite",
           "weight": 14,
-          "score": -0.468,
-          "points": -6.5,
-          "reading": "VIX 24.6 (+2.8), high-yield spread 3.85% (+25bp).",
+          "score": -0.703,
+          "points": -9.8,
+          "reading": "VIX 25.4 (+6.3), high-yield spread 3.91% (+40bp).",
           "why": "Low volatility and tight credit spreads mean investors are comfortable owning risk.",
           "source": "FRED VIXCLS, BAMLH0A0HYM2",
           "status": "auto"
@@ -252,7 +252,7 @@
           "weight": 6,
           "score": -1.0,
           "points": -6.0,
-          "reading": "Nasdaq-100 25,952, 16.9% below its recent high.",
+          "reading": "Nasdaq-100 25,728, 17.6% below its recent high.",
           "why": "Trend confirmation. Trading within a few percent of the recent high counts as bullish.",
           "source": "FRED NASDAQ100",
           "status": "auto"
@@ -294,7 +294,7 @@
         "mode": "contrarian"
       },
       "earnings": null,
-      "drawdown_pct": -16.9
+      "drawdown_pct": -17.6
     },
     "dxy": {
       "title": "Dollar (DXY)",
@@ -304,7 +304,7 @@
         "macro": "leans bullish",
         "trend": "bullish",
         "text": "Macro and price trend agree: both are bullish.",
-        "macro_net": 0.242,
+        "macro_net": 0.254,
         "trend_score": 0.739
       },
       "price": {
@@ -313,11 +313,11 @@
       },
       "bias": {
         "score": 64,
-        "net": 0.271,
+        "net": 0.283,
         "label": "leans bullish",
         "conviction": "moderate",
         "bearish_pts": 3.0,
-        "bullish_pts": 30.1
+        "bullish_pts": 31.3
       },
       "headline": "Dollar (DXY) reads leans bullish: the rate gap and the policy path outweigh fiscal worries.",
       "drivers": [
@@ -362,9 +362,9 @@
           "name": "Safe-haven demand",
           "short": "safe-haven demand",
           "weight": 10,
-          "score": 0.234,
-          "points": 2.3,
-          "reading": "VIX 24.6 (+2.8), high-yield spread 3.85% (+25bp). Calm markets mean less safe-haven demand for the dollar.",
+          "score": 0.352,
+          "points": 3.5,
+          "reading": "VIX 25.4 (+6.3), high-yield spread 3.91% (+40bp). Calm markets mean less safe-haven demand for the dollar.",
           "why": "The dollar tends to catch a bid when volatility and credit spreads jump. Calm markets take that support away.",
           "source": "FRED VIXCLS, BAMLH0A0HYM2",
           "status": "auto"
@@ -464,7 +464,7 @@
         "macro": "leans bearish",
         "trend": "bearish",
         "text": "Macro and price trend agree: both are bearish.",
-        "macro_net": -0.168,
+        "macro_net": -0.181,
         "trend_score": -0.666
       },
       "price": {
@@ -472,11 +472,11 @@
         "note": "−0.9% over the week, −2.1% over four weeks"
       },
       "bias": {
-        "score": 39,
-        "net": -0.227,
+        "score": 38,
+        "net": -0.239,
         "label": "leans bearish",
         "conviction": "weak",
-        "bearish_pts": 30.7,
+        "bearish_pts": 31.9,
         "bullish_pts": 8.0
       },
       "headline": "EURUSD reads leans bearish: the rate gap and price trend outweigh fund positioning.",
@@ -522,9 +522,9 @@
           "name": "Risk mood",
           "short": "the risk mood",
           "weight": 10,
-          "score": -0.234,
-          "points": -2.3,
-          "reading": "VIX 24.6 (+2.8), high-yield spread 3.85% (+25bp). Calm markets ease demand for the dollar as a safe haven.",
+          "score": -0.352,
+          "points": -3.5,
+          "reading": "VIX 25.4 (+6.3), high-yield spread 3.91% (+40bp). Calm markets ease demand for the dollar as a safe haven.",
           "why": "Calm markets ease demand for the dollar as a safe haven.",
           "source": "FRED VIXCLS, BAMLH0A0HYM2",
           "status": "auto"
@@ -600,7 +600,7 @@
         "macro": "leans bullish",
         "trend": "bullish",
         "text": "Macro and price trend agree: both are bullish.",
-        "macro_net": 0.267,
+        "macro_net": 0.248,
         "trend_score": 0.474
       },
       "price": {
@@ -608,14 +608,14 @@
         "note": "+0.7% over the week, +1.5% over four weeks"
       },
       "bias": {
-        "score": 65,
-        "net": 0.292,
-        "label": "bullish",
+        "score": 64,
+        "net": 0.275,
+        "label": "leans bullish",
         "conviction": "moderate",
-        "bearish_pts": 3.3,
+        "bearish_pts": 4.9,
         "bullish_pts": 32.4
       },
-      "headline": "USDJPY reads bullish: the rate gap and price trend outweigh the risk mood.",
+      "headline": "USDJPY reads leans bullish: the rate gap and price trend outweigh the risk mood.",
       "drivers": [
         {
           "key": "rate_gap",
@@ -658,9 +658,9 @@
           "name": "Risk mood",
           "short": "the risk mood",
           "weight": 10,
-          "score": -0.327,
-          "points": -3.3,
-          "reading": "VIX 24.6 (+2.8), high-yield spread 3.85% (+25bp). Calm markets weaken the yen as a safe haven.",
+          "score": -0.492,
+          "points": -4.9,
+          "reading": "VIX 25.4 (+6.3), high-yield spread 3.91% (+40bp). Calm markets weaken the yen as a safe haven.",
           "why": "Calm markets weaken the yen as a safe haven.",
           "source": "FRED VIXCLS, BAMLH0A0HYM2",
           "status": "auto"
@@ -736,7 +736,7 @@
         "macro": "leans bearish",
         "trend": "bearish",
         "text": "Macro and price trend agree: both are bearish.",
-        "macro_net": -0.216,
+        "macro_net": -0.232,
         "trend_score": -0.9
       },
       "price": {
@@ -744,11 +744,11 @@
         "note": "−1.3% over the week, −2.8% over four weeks"
       },
       "bias": {
-        "score": 35,
-        "net": -0.298,
+        "score": 34,
+        "net": -0.312,
         "label": "bearish",
         "conviction": "moderate",
-        "bearish_pts": 35.7,
+        "bearish_pts": 37.1,
         "bullish_pts": 6.0
       },
       "headline": "GBPUSD reads bearish: the rate gap and price trend outweigh fund positioning.",
@@ -794,9 +794,9 @@
           "name": "Risk mood",
           "short": "the risk mood",
           "weight": 10,
-          "score": -0.281,
-          "points": -2.8,
-          "reading": "VIX 24.6 (+2.8), high-yield spread 3.85% (+25bp). Calm markets ease demand for the dollar as a safe haven.",
+          "score": -0.422,
+          "points": -4.2,
+          "reading": "VIX 25.4 (+6.3), high-yield spread 3.91% (+40bp). Calm markets ease demand for the dollar as a safe haven.",
           "why": "Calm markets ease demand for the dollar as a safe haven.",
           "source": "FRED VIXCLS, BAMLH0A0HYM2",
           "status": "auto"
@@ -872,7 +872,7 @@
         "macro": "neutral",
         "trend": "flat",
         "text": "Price trend is flat or the macro reading is weak, so the two neither confirm nor contradict each other.",
-        "macro_net": -0.085,
+        "macro_net": -0.069,
         "trend_score": -0.286
       },
       "price": {
@@ -880,12 +880,12 @@
         "note": "23.5% below its 90-day high"
       },
       "bias": {
-        "score": 44,
-        "net": -0.122,
+        "score": 45,
+        "net": -0.109,
         "label": "leans bearish",
         "conviction": "weak",
         "bearish_pts": 12.8,
-        "bullish_pts": 2.2
+        "bullish_pts": 3.4
       },
       "headline": "USOIL reads leans bearish: the dollar and price trend outweigh risk mood.",
       "drivers": [
@@ -930,9 +930,9 @@
           "name": "Risk mood",
           "short": "risk mood",
           "weight": 12,
-          "score": 0.187,
-          "points": 2.2,
-          "reading": "VIX 24.6 (+2.8), high-yield spread 3.85% (+25bp). Calmer markets usually go with steadier growth expectations and firmer oil demand.",
+          "score": 0.281,
+          "points": 3.4,
+          "reading": "VIX 25.4 (+6.3), high-yield spread 3.91% (+40bp). Calmer markets usually go with steadier growth expectations and firmer oil demand.",
           "why": "Calmer markets usually go with steadier growth expectations and firmer oil demand.",
           "source": "FRED VIXCLS, BAMLH0A0HYM2",
           "status": "auto"
@@ -997,21 +997,21 @@
     {
       "key": "eurusd",
       "name": "EURUSD",
-      "bias": 39,
+      "bias": 38,
       "label": "leans bearish",
       "conflict": "aligned"
     },
     {
       "key": "usdjpy",
       "name": "USDJPY",
-      "bias": 65,
-      "label": "bullish",
+      "bias": 64,
+      "label": "leans bullish",
       "conflict": "aligned"
     },
     {
       "key": "gbpusd",
       "name": "GBPUSD",
-      "bias": 35,
+      "bias": 34,
       "label": "bearish",
       "conflict": "aligned"
     }
