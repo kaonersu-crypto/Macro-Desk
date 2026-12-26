@@ -1,28 +1,28 @@
 {
-  "as_of": "2026-12-24",
-  "generated": "2026-12-25T15:31Z",
+  "as_of": "2026-12-25",
+  "generated": "2026-12-26T14:44Z",
   "assets": {
     "gold": {
       "title": "Gold",
       "note": "",
       "conflict": {
-        "state": "unclear",
+        "state": "aligned",
         "macro": "leans bearish",
         "trend": "bearish",
-        "text": "Price trend is flat or the macro reading is weak, so the two neither confirm nor contradict each other.",
-        "macro_net": -0.146,
-        "trend_score": -1.0
+        "text": "Macro and price trend agree: both are bearish.",
+        "macro_net": -0.162,
+        "trend_score": -0.976
       },
       "price": {
         "value": "$3,637",
-        "note": "15.1% below the 90-day high"
+        "note": "14.6% below the 90-day high"
       },
       "bias": {
         "score": 38,
-        "net": -0.231,
+        "net": -0.243,
         "label": "leans bearish",
         "conviction": "weak",
-        "bearish_pts": 33.5,
+        "bearish_pts": 34.7,
         "bullish_pts": 10.4
       },
       "headline": "Gold reads leans bearish: real yields and price action outweigh war and fiscal risk.",
@@ -56,9 +56,9 @@
           "name": "US dollar",
           "short": "the dollar",
           "weight": 13,
-          "score": -0.198,
-          "points": -2.6,
-          "reading": "DXY (rebuilt) 106.11, +0.4% in two weeks.",
+          "score": -0.308,
+          "points": -4.0,
+          "reading": "DXY (rebuilt) 106.15, +0.6% in two weeks.",
           "why": "Gold is priced in dollars. A stronger dollar makes it dearer for buyers in other currencies.",
           "source": "Alpha Vantage FX_DAILY, index rebuilt from six pairs",
           "status": "auto"
@@ -92,9 +92,9 @@
           "name": "Price vs recent high",
           "short": "price action",
           "weight": 10,
-          "score": -1.0,
-          "points": -10.0,
-          "reading": "Gold $3,637, 15.1% below its 90-day high.",
+          "score": -0.976,
+          "points": -9.8,
+          "reading": "Gold $3,637, 14.6% below its 90-day high.",
           "why": "Checks whether the market is agreeing with the fundamentals.",
           "source": "Alpha Vantage GOLD_SILVER_HISTORY",
           "status": "auto"
@@ -134,7 +134,7 @@
         "mode": "contrarian"
       },
       "earnings": null,
-      "drawdown_pct": -15.1
+      "drawdown_pct": -14.6
     },
     "nasdaq": {
       "title": "Nasdaq-100",
@@ -303,19 +303,19 @@
         "trend": "bullish",
         "text": "Macro and price trend agree: both are bullish.",
         "macro_net": 0.173,
-        "trend_score": 0.431
+        "trend_score": 0.361
       },
       "price": {
-        "value": "106.11",
-        "note": "0.5% below the seven-week high"
+        "value": "106.15",
+        "note": "0.4% below the seven-week high"
       },
       "bias": {
         "score": 59,
-        "net": 0.189,
+        "net": 0.185,
         "label": "leans bullish",
         "conviction": "weak",
         "bearish_pts": 6.6,
-        "bullish_pts": 25.4
+        "bullish_pts": 25.0
       },
       "headline": "Dollar (DXY) reads leans bullish: the rate gap and the policy path outweigh fiscal worries.",
       "drivers": [
@@ -408,9 +408,9 @@
           "name": "Price trend",
           "short": "price trend",
           "weight": 6,
-          "score": 0.431,
-          "points": 2.6,
-          "reading": "DXY 106.11, 0.5% below its seven-week high, +0.0% over the week.",
+          "score": 0.361,
+          "points": 2.2,
+          "reading": "DXY 106.15, 0.4% below its seven-week high, −0.3% over the week.",
           "why": "Trend confirmation. A rising index close to its recent high counts as bullish.",
           "source": "Alpha Vantage FX_DAILY, index rebuilt from six pairs",
           "status": "auto"
@@ -452,7 +452,7 @@
         "mode": "contrarian"
       },
       "earnings": null,
-      "drawdown_pct": -0.5
+      "drawdown_pct": -0.4
     },
     "eurusd": {
       "title": "EURUSD",
@@ -460,24 +460,24 @@
       "conflict": {
         "state": "unclear",
         "macro": "leans bearish",
-        "trend": "bearish",
+        "trend": "flat",
         "text": "Price trend is flat or the macro reading is weak, so the two neither confirm nor contradict each other.",
         "macro_net": -0.13,
-        "trend_score": -0.463
+        "trend_score": -0.266
       },
       "price": {
-        "value": "1.0703",
-        "note": "−0.2% over the week, −2.4% over four weeks"
+        "value": "1.0696",
+        "note": "+0.3% over the week, −2.2% over four weeks"
       },
       "bias": {
-        "score": 41,
-        "net": -0.17,
+        "score": 43,
+        "net": -0.147,
         "label": "leans bearish",
         "conviction": "weak",
-        "bearish_pts": 27.1,
+        "bearish_pts": 24.7,
         "bullish_pts": 10.1
       },
-      "headline": "EURUSD reads leans bearish: the rate gap and price trend outweigh fund positioning.",
+      "headline": "EURUSD reads leans bearish: the rate gap and US real yields outweigh fund positioning.",
       "drivers": [
         {
           "key": "rate_gap",
@@ -544,9 +544,9 @@
           "name": "Price trend",
           "short": "price trend",
           "weight": 12,
-          "score": -0.463,
-          "points": -5.6,
-          "reading": "EURUSD 1.0703, −0.2% over the week, −2.4% over four weeks.",
+          "score": -0.266,
+          "points": -3.2,
+          "reading": "EURUSD 1.0696, +0.3% over the week, −2.2% over four weeks.",
           "why": "Trend confirmation. The score blends the last week and the last four weeks.",
           "source": "Alpha Vantage FX_DAILY",
           "status": "auto"
@@ -594,24 +594,24 @@
       "title": "USDJPY",
       "note": "Bullish means the dollar rising against the yen.",
       "conflict": {
-        "state": "aligned",
+        "state": "unclear",
         "macro": "bullish",
-        "trend": "bullish",
-        "text": "Macro and price trend agree: both are bullish.",
+        "trend": "flat",
+        "text": "Price trend is flat or the macro reading is weak, so the two neither confirm nor contradict each other.",
         "macro_net": 0.322,
-        "trend_score": 0.37
+        "trend_score": 0.276
       },
       "price": {
-        "value": "161.94",
-        "note": "+0.3% over the week, +1.7% over four weeks"
+        "value": "161.92",
+        "note": "+0.1% over the week, +1.5% over four weeks"
       },
       "bias": {
         "score": 66,
-        "net": 0.328,
+        "net": 0.317,
         "label": "bullish",
         "conviction": "moderate",
         "bearish_pts": 0,
-        "bullish_pts": 32.7
+        "bullish_pts": 31.6
       },
       "headline": "USDJPY reads bullish: the rate gap and US real yields point the same way.",
       "drivers": [
@@ -680,9 +680,9 @@
           "name": "Price trend",
           "short": "price trend",
           "weight": 12,
-          "score": 0.37,
-          "points": 4.4,
-          "reading": "USDJPY 161.94, +0.3% over the week, +1.7% over four weeks.",
+          "score": 0.276,
+          "points": 3.3,
+          "reading": "USDJPY 161.92, +0.1% over the week, +1.5% over four weeks.",
           "why": "Trend confirmation. The score blends the last week and the last four weeks.",
           "source": "Alpha Vantage FX_DAILY",
           "status": "auto"
@@ -735,18 +735,18 @@
         "trend": "bearish",
         "text": "Price trend is flat or the macro reading is weak, so the two neither confirm nor contradict each other.",
         "macro_net": -0.147,
-        "trend_score": -0.396
+        "trend_score": -0.304
       },
       "price": {
-        "value": "1.2790",
-        "note": "+0.0% over the week, −2.4% over four weeks"
+        "value": "1.2799",
+        "note": "+0.2% over the week, −2.3% over four weeks"
       },
       "bias": {
-        "score": 41,
-        "net": -0.177,
+        "score": 42,
+        "net": -0.166,
         "label": "leans bearish",
         "conviction": "weak",
-        "bearish_pts": 27.9,
+        "bearish_pts": 26.7,
         "bullish_pts": 10.3
       },
       "headline": "GBPUSD reads leans bearish: the rate gap and US real yields outweigh fund positioning.",
@@ -816,9 +816,9 @@
           "name": "Price trend",
           "short": "price trend",
           "weight": 12,
-          "score": -0.396,
-          "points": -4.8,
-          "reading": "GBPUSD 1.2790, +0.0% over the week, −2.4% over four weeks.",
+          "score": -0.304,
+          "points": -3.6,
+          "reading": "GBPUSD 1.2799, +0.2% over the week, −2.3% over four weeks.",
           "why": "Trend confirmation. The score blends the last week and the last four weeks.",
           "source": "Alpha Vantage FX_DAILY",
           "status": "auto"
@@ -867,10 +867,10 @@
       "note": "",
       "conflict": {
         "state": "unclear",
-        "macro": "neutral",
+        "macro": "leans bearish",
         "trend": "bearish",
         "text": "Price trend is flat or the macro reading is weak, so the two neither confirm nor contradict each other.",
-        "macro_net": -0.074,
+        "macro_net": -0.099,
         "trend_score": -0.32
       },
       "price": {
@@ -878,11 +878,11 @@
         "note": "21.2% below its 90-day high"
       },
       "bias": {
-        "score": 44,
-        "net": -0.119,
+        "score": 43,
+        "net": -0.14,
         "label": "leans bearish",
         "conviction": "weak",
-        "bearish_pts": 10.3,
+        "bearish_pts": 12.0,
         "bullish_pts": 0
       },
       "headline": "USOIL reads leans bearish: price trend and the dollar point the same way.",
@@ -904,9 +904,9 @@
           "name": "Dollar link",
           "short": "the dollar",
           "weight": 16,
-          "score": -0.198,
-          "points": -3.2,
-          "reading": "DXY (rebuilt) +0.4% in two weeks. Oil is priced in dollars, so a stronger dollar tends to weigh on it.",
+          "score": -0.308,
+          "points": -4.9,
+          "reading": "DXY (rebuilt) +0.6% in two weeks. Oil is priced in dollars, so a stronger dollar tends to weigh on it.",
           "why": "Oil is priced in dollars, so a stronger dollar makes it dearer for buyers using other currencies.",
           "source": "Alpha Vantage FX_DAILY (via the dollar index)",
           "status": "auto"
@@ -995,7 +995,7 @@
     {
       "key": "eurusd",
       "name": "EURUSD",
-      "bias": 41,
+      "bias": 43,
       "label": "leans bearish",
       "conflict": "unclear"
     },
@@ -1004,12 +1004,12 @@
       "name": "USDJPY",
       "bias": 66,
       "label": "bullish",
-      "conflict": "aligned"
+      "conflict": "unclear"
     },
     {
       "key": "gbpusd",
       "name": "GBPUSD",
-      "bias": 41,
+      "bias": 42,
       "label": "leans bearish",
       "conflict": "unclear"
     }
