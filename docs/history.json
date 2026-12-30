@@ -4950,5 +4950,82 @@
   "macro_net": -0.092,
   "trend": -0.32,
   "conflict": "unclear"
+ },
+ {
+  "date": "2026-12-29",
+  "asset": "dxy",
+  "bias": 62,
+  "net": 0.237,
+  "price": 106.80800009054454,
+  "cot_index": 60,
+  "macro_net": 0.21,
+  "trend": 0.656,
+  "conflict": "aligned"
+ },
+ {
+  "date": "2026-12-29",
+  "asset": "eurusd",
+  "bias": 39,
+  "net": -0.226,
+  "price": 1.0624,
+  "cot_index": 1,
+  "macro_net": -0.177,
+  "trend": -0.587,
+  "conflict": "aligned"
+ },
+ {
+  "date": "2026-12-29",
+  "asset": "gbpusd",
+  "bias": 38,
+  "net": -0.233,
+  "price": 1.2726,
+  "cot_index": 11,
+  "macro_net": -0.192,
+  "trend": -0.538,
+  "conflict": "aligned"
+ },
+ {
+  "date": "2026-12-29",
+  "asset": "gold",
+  "bias": 35,
+  "net": -0.306,
+  "price": 3541.4790420583,
+  "cot_index": 39,
+  "macro_net": -0.229,
+  "trend": -1.0,
+  "conflict": "aligned"
+ },
+ {
+  "date": "2026-12-29",
+  "asset": "nasdaq",
+  "bias": 37,
+  "net": -0.264,
+  "price": 27755.77,
+  "cot_index": 74,
+  "macro_net": -0.218,
+  "trend": -1.0,
+  "conflict": "aligned"
+ },
+ {
+  "date": "2026-12-29",
+  "asset": "usdjpy",
+  "bias": 70,
+  "net": 0.395,
+  "price": 162.76,
+  "cot_index": 63,
+  "macro_net": 0.391,
+  "trend": 0.427,
+  "conflict": "aligned"
+ },
+ {
+  "date": "2026-12-29",
+  "asset": "usoil",
+  "bias": 41,
+  "net": -0.179,
+  "price": 86.64,
+  "cot_index": null,
+  "macro_net": -0.147,
+  "trend": -0.32,
+  "conflict": "unclear"
  }
 ]
