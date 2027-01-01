@@ -1,29 +1,29 @@
 {
-  "as_of": "2026-12-30",
-  "generated": "2026-12-31T16:03Z",
+  "as_of": "2026-12-31",
+  "generated": "2027-01-01T16:26Z",
   "assets": {
     "gold": {
       "title": "Gold",
       "note": "",
       "conflict": {
         "state": "aligned",
-        "macro": "leans bearish",
+        "macro": "bearish",
         "trend": "bearish",
         "text": "Macro and price trend agree: both are bearish.",
-        "macro_net": -0.215,
-        "trend_score": -1.0
+        "macro_net": -0.291,
+        "trend_score": -0.982
       },
       "price": {
-        "value": "$3,521",
-        "note": "16.0% below the 90-day high"
+        "value": "$3,577",
+        "note": "14.7% below the 90-day high"
       },
       "bias": {
-        "score": 35,
-        "net": -0.294,
+        "score": 32,
+        "net": -0.36,
         "label": "bearish",
         "conviction": "moderate",
-        "bearish_pts": 42.9,
-        "bullish_pts": 13.6
+        "bearish_pts": 50.8,
+        "bullish_pts": 14.8
       },
       "headline": "Gold reads bearish: real yields and the Fed path outweigh inflation expectations.",
       "drivers": [
@@ -32,9 +32,9 @@
           "name": "Real yields",
           "short": "real yields",
           "weight": 27,
-          "score": -0.693,
-          "points": -18.7,
-          "reading": "10-year TIPS yield 2.89%, +11bp in two weeks.",
+          "score": -0.735,
+          "points": -19.8,
+          "reading": "10-year TIPS yield 2.90%, +13bp in two weeks.",
           "why": "Gold pays no interest, so higher inflation-adjusted yields raise the cost of holding it.",
           "source": "FRED DFII10",
           "status": "auto"
@@ -44,9 +44,9 @@
           "name": "Fed path",
           "short": "the Fed path",
           "weight": 18,
-          "score": -0.662,
-          "points": -11.9,
-          "reading": "Fed funds 4.00–4.25%, last move +25bp. 2-year yield 4.85%, +13bp in two weeks.",
+          "score": -0.7,
+          "points": -12.6,
+          "reading": "Fed funds 4.00–4.25%, last move +25bp. 2-year yield 4.83%, +16bp in two weeks.",
           "why": "A tightening Fed and rising 2-year yields pull money toward cash and bonds.",
           "source": "FRED DFEDTARU, DGS2; guidance from manual.json",
           "status": "auto"
@@ -56,9 +56,9 @@
           "name": "US dollar",
           "short": "the dollar",
           "weight": 13,
-          "score": -0.179,
-          "points": -2.3,
-          "reading": "DXY (rebuilt) 106.98, +0.4% in two weeks.",
+          "score": -0.659,
+          "points": -8.6,
+          "reading": "DXY (rebuilt) 107.48, +1.3% in two weeks.",
           "why": "Gold is priced in dollars. A stronger dollar makes it dearer for buyers in other currencies.",
           "source": "Alpha Vantage FX_DAILY, index rebuilt from six pairs",
           "status": "auto"
@@ -68,9 +68,9 @@
           "name": "Inflation expectations",
           "short": "inflation expectations",
           "weight": 9,
-          "score": 0.6,
-          "points": 5.4,
-          "reading": "10-year breakeven 2.16%, +9bp in two weeks.",
+          "score": 0.733,
+          "points": 6.6,
+          "reading": "10-year breakeven 2.20%, +11bp in two weeks.",
           "why": "Rising breakevens support gold as an inflation hedge. Steady ones mean yields are rising in real terms, not on inflation fears.",
           "source": "FRED T10YIE",
           "status": "auto"
@@ -92,9 +92,9 @@
           "name": "Price vs recent high",
           "short": "price action",
           "weight": 10,
-          "score": -1.0,
-          "points": -10.0,
-          "reading": "Gold $3,521, 16.0% below its 90-day high.",
+          "score": -0.982,
+          "points": -9.8,
+          "reading": "Gold $3,577, 14.7% below its 90-day high.",
           "why": "Checks whether the market is agreeing with the fundamentals.",
           "source": "Alpha Vantage GOLD_SILVER_HISTORY",
           "status": "auto"
@@ -134,7 +134,7 @@
         "mode": "contrarian"
       },
       "earnings": null,
-      "drawdown_pct": -16.0
+      "drawdown_pct": -14.7
     },
     "nasdaq": {
       "title": "Nasdaq-100",
@@ -144,20 +144,20 @@
         "macro": "leans bearish",
         "trend": "bearish",
         "text": "Macro and price trend agree: both are bearish.",
-        "macro_net": -0.23,
+        "macro_net": -0.222,
         "trend_score": -1.0
       },
       "price": {
-        "value": "27,555",
-        "note": "11.8% below the recent high"
+        "value": "27,264",
+        "note": "12.7% below the recent high"
       },
       "bias": {
-        "score": 36,
-        "net": -0.276,
+        "score": 37,
+        "net": -0.269,
         "label": "leans bearish",
         "conviction": "moderate",
-        "bearish_pts": 38.7,
-        "bullish_pts": 11.1
+        "bearish_pts": 38.3,
+        "bullish_pts": 11.4
       },
       "headline": "Nasdaq-100 reads leans bearish: real yields and the Fed path outweigh risk appetite.",
       "drivers": [
@@ -166,9 +166,9 @@
           "name": "Real yields",
           "short": "real yields",
           "weight": 22,
-          "score": -0.693,
-          "points": -15.2,
-          "reading": "10-year TIPS yield 2.89%, +11bp in two weeks.",
+          "score": -0.735,
+          "points": -16.2,
+          "reading": "10-year TIPS yield 2.90%, +13bp in two weeks.",
           "why": "Growth stocks are valued on distant earnings. Higher real yields discount those earnings harder.",
           "source": "FRED DFII10",
           "status": "auto"
@@ -178,9 +178,9 @@
           "name": "Fed path",
           "short": "the Fed path",
           "weight": 14,
-          "score": -0.662,
-          "points": -9.3,
-          "reading": "Fed funds 4.00–4.25%, last move +25bp. 2-year yield 4.85%, +13bp in two weeks.",
+          "score": -0.7,
+          "points": -9.8,
+          "reading": "Fed funds 4.00–4.25%, last move +25bp. 2-year yield 4.83%, +16bp in two weeks.",
           "why": "Tighter policy raises borrowing costs and competes with stocks for money.",
           "source": "FRED DFEDTARU, DGS2; guidance from manual.json",
           "status": "auto"
@@ -202,9 +202,9 @@
           "name": "Net liquidity",
           "short": "liquidity",
           "weight": 9,
-          "score": -0.21,
-          "points": -1.9,
-          "reading": "Net liquidity $5,856B, 23rd percentile of five years, +27B over four weeks.",
+          "score": 0.035,
+          "points": 0.3,
+          "reading": "Net liquidity $5,851B, 22nd percentile of five years, +76B over four weeks.",
           "why": "Fed assets minus the Treasury cash account and reverse repos. More liquidity has tended to lift risk assets.",
           "source": "FRED WALCL minus WTREGEN minus RRPONTSYD",
           "status": "auto"
@@ -252,7 +252,7 @@
           "weight": 6,
           "score": -1.0,
           "points": -6.0,
-          "reading": "Nasdaq-100 27,555, 11.8% below its recent high.",
+          "reading": "Nasdaq-100 27,264, 12.7% below its recent high.",
           "why": "Trend confirmation. Trading within a few percent of the recent high counts as bullish.",
           "source": "FRED NASDAQ100",
           "status": "auto"
@@ -292,7 +292,7 @@
         "mode": "contrarian"
       },
       "earnings": null,
-      "drawdown_pct": -11.8
+      "drawdown_pct": -12.7
     },
     "dxy": {
       "title": "Dollar (DXY)",
@@ -302,22 +302,22 @@
         "macro": "leans bullish",
         "trend": "bullish",
         "text": "Macro and price trend agree: both are bullish.",
-        "macro_net": 0.216,
-        "trend_score": 0.65
+        "macro_net": 0.229,
+        "trend_score": 0.822
       },
       "price": {
-        "value": "106.98",
+        "value": "107.48",
         "note": "0.0% below the seven-week high"
       },
       "bias": {
-        "score": 62,
-        "net": 0.242,
+        "score": 63,
+        "net": 0.264,
         "label": "leans bullish",
-        "conviction": "weak",
+        "conviction": "moderate",
         "bearish_pts": 6.9,
-        "bullish_pts": 31.0
+        "bullish_pts": 33.2
       },
-      "headline": "Dollar (DXY) reads leans bullish: the policy path and the rate gap outweigh fiscal worries.",
+      "headline": "Dollar (DXY) reads leans bullish: the policy path and US real yields outweigh fiscal worries.",
       "drivers": [
         {
           "key": "rate_gap",
@@ -336,9 +336,9 @@
           "name": "Expected policy path",
           "short": "the policy path",
           "weight": 20,
-          "score": 0.412,
-          "points": 8.2,
-          "reading": "US 2-year yield +13bp in two weeks. Futures give the Fed better than even odds of another hike on 28 October. The ECB is not expected to move before December, and the BoJ's split vote points to gradual tightening.",
+          "score": 0.45,
+          "points": 9.0,
+          "reading": "US 2-year yield +16bp in two weeks. Futures give the Fed better than even odds of another hike on 28 October. The ECB is not expected to move before December, and the BoJ's split vote points to gradual tightening.",
           "why": "Markets trade where central banks are heading, not just where rates are. A Fed priced for more hikes than the ECB and BoJ supports the dollar. The edge is entered by hand.",
           "source": "FRED DGS2; edge from manual.json",
           "status": "manual"
@@ -348,9 +348,9 @@
           "name": "US real yields",
           "short": "US real yields",
           "weight": 10,
-          "score": 0.693,
-          "points": 6.9,
-          "reading": "10-year TIPS yield 2.89%, +11bp in two weeks. Higher US real yields draw in foreign money.",
+          "score": 0.735,
+          "points": 7.3,
+          "reading": "10-year TIPS yield 2.90%, +13bp in two weeks. Higher US real yields draw in foreign money.",
           "why": "Higher inflation-adjusted returns on Treasuries draw in foreign money.",
           "source": "FRED DFII10",
           "status": "auto"
@@ -408,9 +408,9 @@
           "name": "Price trend",
           "short": "price trend",
           "weight": 6,
-          "score": 0.65,
-          "points": 3.9,
-          "reading": "DXY 106.98, 0.0% below its seven-week high, +0.6% over the week.",
+          "score": 0.822,
+          "points": 4.9,
+          "reading": "DXY 107.48, 0.0% below its seven-week high, +1.3% over the week.",
           "why": "Trend confirmation. A rising index close to its recent high counts as bullish.",
           "source": "Alpha Vantage FX_DAILY, index rebuilt from six pairs",
           "status": "auto"
@@ -462,22 +462,22 @@
         "macro": "leans bearish",
         "trend": "bearish",
         "text": "Macro and price trend agree: both are bearish.",
-        "macro_net": -0.18,
-        "trend_score": -0.605
+        "macro_net": -0.195,
+        "trend_score": -0.927
       },
       "price": {
-        "value": "1.0598",
-        "note": "−0.7% over the week, −2.2% over four weeks"
+        "value": "1.0540",
+        "note": "−1.5% over the week, −2.6% over four weeks"
       },
       "bias": {
-        "score": 38,
-        "net": -0.231,
+        "score": 36,
+        "net": -0.283,
         "label": "leans bearish",
-        "conviction": "weak",
-        "bearish_pts": 33.9,
+        "conviction": "moderate",
+        "bearish_pts": 39.0,
         "bullish_pts": 10.7
       },
-      "headline": "EURUSD reads leans bearish: the rate gap and US real yields outweigh fund positioning.",
+      "headline": "EURUSD reads leans bearish: price trend and the rate gap outweigh fund positioning.",
       "drivers": [
         {
           "key": "rate_gap",
@@ -496,9 +496,9 @@
           "name": "Expected policy path",
           "short": "the policy path",
           "weight": 22,
-          "score": -0.312,
-          "points": -6.9,
-          "reading": "US 2-year yield +13bp in two weeks. The ECB hiked on 10 September, but markets price at most one more hike this year while the Fed is signalling another.",
+          "score": -0.35,
+          "points": -7.7,
+          "reading": "US 2-year yield +16bp in two weeks. The ECB hiked on 10 September, but markets price at most one more hike this year while the Fed is signalling another.",
           "why": "Markets trade where central banks are heading. The regional edge is entered by hand and blended with the move in US 2-year yields.",
           "source": "FRED DGS2; regional edge from manual.json",
           "status": "manual"
@@ -508,9 +508,9 @@
           "name": "US real yields",
           "short": "US real yields",
           "weight": 12,
-          "score": -0.693,
-          "points": -8.3,
-          "reading": "10-year TIPS yield 2.89%, +11bp in two weeks. Higher US real yields pull money out of the euro.",
+          "score": -0.735,
+          "points": -8.8,
+          "reading": "10-year TIPS yield 2.90%, +13bp in two weeks. Higher US real yields pull money out of the euro.",
           "why": "Higher inflation-adjusted returns on Treasuries draw in foreign money and lift the dollar.",
           "source": "FRED DFII10",
           "status": "auto"
@@ -544,9 +544,9 @@
           "name": "Price trend",
           "short": "price trend",
           "weight": 12,
-          "score": -0.605,
-          "points": -7.3,
-          "reading": "EURUSD 1.0598, −0.7% over the week, −2.2% over four weeks.",
+          "score": -0.927,
+          "points": -11.1,
+          "reading": "EURUSD 1.0540, −1.5% over the week, −2.6% over four weeks.",
           "why": "Trend confirmation. The score blends the last week and the last four weeks.",
           "source": "Alpha Vantage FX_DAILY",
           "status": "auto"
@@ -594,24 +594,24 @@
       "title": "USDJPY",
       "note": "Bullish means the dollar rising against the yen.",
       "conflict": {
-        "state": "unclear",
+        "state": "aligned",
         "macro": "bullish",
-        "trend": "flat",
-        "text": "Price trend is flat or the macro reading is weak, so the two neither confirm nor contradict each other.",
-        "macro_net": 0.357,
-        "trend_score": 0.294
+        "trend": "bullish",
+        "text": "Macro and price trend agree: both are bullish.",
+        "macro_net": 0.373,
+        "trend_score": 0.43
       },
       "price": {
-        "value": "162.44",
-        "note": "+0.4% over the week, +1.0% over four weeks"
+        "value": "162.97",
+        "note": "+0.6% over the week, +1.3% over four weeks"
       },
       "bias": {
-        "score": 67,
-        "net": 0.35,
+        "score": 69,
+        "net": 0.38,
         "label": "bullish",
         "conviction": "moderate",
         "bearish_pts": 0.2,
-        "bullish_pts": 35.2
+        "bullish_pts": 38.2
       },
       "headline": "USDJPY reads bullish: the rate gap and US real yields outweigh fund positioning.",
       "drivers": [
@@ -632,9 +632,9 @@
           "name": "Expected policy path",
           "short": "the policy path",
           "weight": 22,
-          "score": 0.262,
-          "points": 5.8,
-          "reading": "US 2-year yield +13bp in two weeks. The BoJ raised rates to 1.25% and signalled more, but the gap to US rates is still wide.",
+          "score": 0.3,
+          "points": 6.6,
+          "reading": "US 2-year yield +16bp in two weeks. The BoJ raised rates to 1.25% and signalled more, but the gap to US rates is still wide.",
           "why": "Markets trade where central banks are heading. The regional edge is entered by hand and blended with the move in US 2-year yields.",
           "source": "FRED DGS2; regional edge from manual.json",
           "status": "manual"
@@ -644,9 +644,9 @@
           "name": "US real yields",
           "short": "US real yields",
           "weight": 12,
-          "score": 0.693,
-          "points": 8.3,
-          "reading": "10-year TIPS yield 2.89%, +11bp in two weeks. Higher US real yields widen the return gap over the yen.",
+          "score": 0.735,
+          "points": 8.8,
+          "reading": "10-year TIPS yield 2.90%, +13bp in two weeks. Higher US real yields widen the return gap over the yen.",
           "why": "Higher inflation-adjusted returns on Treasuries draw in foreign money and lift the dollar.",
           "source": "FRED DFII10",
           "status": "auto"
@@ -680,9 +680,9 @@
           "name": "Price trend",
           "short": "price trend",
           "weight": 12,
-          "score": 0.294,
-          "points": 3.5,
-          "reading": "USDJPY 162.44, +0.4% over the week, +1.0% over four weeks.",
+          "score": 0.43,
+          "points": 5.2,
+          "reading": "USDJPY 162.97, +0.6% over the week, +1.3% over four weeks.",
           "why": "Trend confirmation. The score blends the last week and the last four weeks.",
           "source": "Alpha Vantage FX_DAILY",
           "status": "auto"
@@ -734,19 +734,19 @@
         "macro": "leans bearish",
         "trend": "bearish",
         "text": "Macro and price trend agree: both are bearish.",
-        "macro_net": -0.2,
-        "trend_score": -0.525
+        "macro_net": -0.215,
+        "trend_score": -0.696
       },
       "price": {
-        "value": "1.2701",
-        "note": "−0.4% over the week, −2.4% over four weeks"
+        "value": "1.2670",
+        "note": "−0.9% over the week, −2.3% over four weeks"
       },
       "bias": {
-        "score": 38,
-        "net": -0.239,
+        "score": 36,
+        "net": -0.273,
         "label": "leans bearish",
-        "conviction": "weak",
-        "bearish_pts": 35.1,
+        "conviction": "moderate",
+        "bearish_pts": 38.4,
         "bullish_pts": 11.2
       },
       "headline": "GBPUSD reads leans bearish: the rate gap and US real yields outweigh fund positioning.",
@@ -768,9 +768,9 @@
           "name": "Expected policy path",
           "short": "the policy path",
           "weight": 22,
-          "score": -0.212,
-          "points": -4.7,
-          "reading": "US 2-year yield +13bp in two weeks. The BoE held at 3.75% and warned a long Middle East conflict could warrant tighter policy, but the Fed is further ahead.",
+          "score": -0.25,
+          "points": -5.5,
+          "reading": "US 2-year yield +16bp in two weeks. The BoE held at 3.75% and warned a long Middle East conflict could warrant tighter policy, but the Fed is further ahead.",
           "why": "Markets trade where central banks are heading. The regional edge is entered by hand and blended with the move in US 2-year yields.",
           "source": "FRED DGS2; regional edge from manual.json",
           "status": "manual"
@@ -780,9 +780,9 @@
           "name": "US real yields",
           "short": "US real yields",
           "weight": 12,
-          "score": -0.693,
-          "points": -8.3,
-          "reading": "10-year TIPS yield 2.89%, +11bp in two weeks. Higher US real yields pull money out of sterling.",
+          "score": -0.735,
+          "points": -8.8,
+          "reading": "10-year TIPS yield 2.90%, +13bp in two weeks. Higher US real yields pull money out of sterling.",
           "why": "Higher inflation-adjusted returns on Treasuries draw in foreign money and lift the dollar.",
           "source": "FRED DFII10",
           "status": "auto"
@@ -816,9 +816,9 @@
           "name": "Price trend",
           "short": "price trend",
           "weight": 12,
-          "score": -0.525,
-          "points": -6.3,
-          "reading": "GBPUSD 1.2701, −0.4% over the week, −2.4% over four weeks.",
+          "score": -0.696,
+          "points": -8.3,
+          "reading": "GBPUSD 1.2670, −0.9% over the week, −2.3% over four weeks.",
           "why": "Trend confirmation. The score blends the last week and the last four weeks.",
           "source": "Alpha Vantage FX_DAILY",
           "status": "auto"
@@ -866,11 +866,11 @@
       "title": "USOIL",
       "note": "",
       "conflict": {
-        "state": "unclear",
-        "macro": "neutral",
+        "state": "aligned",
+        "macro": "leans bearish",
         "trend": "bearish",
-        "text": "Price trend is flat or the macro reading is weak, so the two neither confirm nor contradict each other.",
-        "macro_net": -0.078,
+        "text": "Macro and price trend agree: both are bearish.",
+        "macro_net": -0.187,
         "trend_score": -0.365
       },
       "price": {
@@ -878,14 +878,14 @@
         "note": "26.5% below its 90-day high"
       },
       "bias": {
-        "score": 43,
-        "net": -0.131,
+        "score": 39,
+        "net": -0.221,
         "label": "leans bearish",
         "conviction": "weak",
-        "bearish_pts": 11.3,
+        "bearish_pts": 19.0,
         "bullish_pts": 0
       },
-      "headline": "USOIL reads leans bearish: price trend and the dollar point the same way.",
+      "headline": "USOIL reads leans bearish: the dollar and price trend point the same way.",
       "drivers": [
         {
           "key": "supply",
@@ -904,9 +904,9 @@
           "name": "Dollar link",
           "short": "the dollar",
           "weight": 16,
-          "score": -0.179,
-          "points": -2.9,
-          "reading": "DXY (rebuilt) +0.4% in two weeks. Oil is priced in dollars, so a stronger dollar tends to weigh on it.",
+          "score": -0.659,
+          "points": -10.6,
+          "reading": "DXY (rebuilt) +1.3% in two weeks. Oil is priced in dollars, so a stronger dollar tends to weigh on it.",
           "why": "Oil is priced in dollars, so a stronger dollar makes it dearer for buyers using other currencies.",
           "source": "Alpha Vantage FX_DAILY (via the dollar index)",
           "status": "auto"
@@ -959,18 +959,18 @@
       "key": "real_yield",
       "name": "Real yields",
       "phrase": "real yields",
-      "gold": -0.693,
-      "nasdaq": -0.693,
-      "dxy": 0.693,
+      "gold": -0.735,
+      "nasdaq": -0.735,
+      "dxy": 0.735,
       "verdict": "agree"
     },
     {
       "key": "fed_path",
       "name": "Fed path",
       "phrase": "the Fed path",
-      "gold": -0.662,
-      "nasdaq": -0.662,
-      "dxy": 0.412,
+      "gold": -0.7,
+      "nasdaq": -0.7,
+      "dxy": 0.45,
       "verdict": "agree"
     },
     {
@@ -988,28 +988,28 @@
     {
       "key": "dxy",
       "name": "Dollar (DXY)",
-      "bias": 62,
+      "bias": 63,
       "label": "leans bullish",
       "conflict": "aligned"
     },
     {
       "key": "eurusd",
       "name": "EURUSD",
-      "bias": 38,
+      "bias": 36,
       "label": "leans bearish",
       "conflict": "aligned"
     },
     {
       "key": "usdjpy",
       "name": "USDJPY",
-      "bias": 67,
+      "bias": 69,
       "label": "bullish",
-      "conflict": "unclear"
+      "conflict": "aligned"
     },
     {
       "key": "gbpusd",
       "name": "GBPUSD",
-      "bias": 38,
+      "bias": 36,
       "label": "leans bearish",
       "conflict": "aligned"
     }
